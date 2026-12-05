@@ -32,7 +32,6 @@ controlling
 shulkerboxtooltip
 betterf3
 cherished-worlds
-modelfix
 morechathistory
 better-advancements
 pets-mod
@@ -42,7 +41,7 @@ dynamiccrosshair
 bettergrassify
 durability-tooltip
 xaeroplus
-client_tweaks
+client-tweaks
 ukus-armor-hud
 zfastnoise
 asyncparticles
