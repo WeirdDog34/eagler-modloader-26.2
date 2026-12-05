@@ -40,15 +40,11 @@ controlify
 dynamiccrosshair
 bettergrassify
 durability-tooltip
-xaeroplus
 client-tweaks
 ukus-armor-hud
 zfastnoise
-asyncparticles
-viafabricplus
 voxy
 clientsort
-in-game-account-switcher
 e4mc
 viaversion
 # Not included: Replay Mod and Sodium. Together they made the browser compiler run out of memory
