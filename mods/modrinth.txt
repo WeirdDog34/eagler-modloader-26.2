@@ -20,6 +20,32 @@ nopeeking                # Password Hider
 emoji-type               # Emoji Type
 simple-item-editor       # Item Editor
 impact-frames-pvp        # Impact Frames
+xaeros-minimap           # Minimap
+entitytexturefeatures
+entity-model-features
+xaeros-world-map
+continuity
+mouse-tweaks
+clumps
+searchables
+controlling
+shulkerboxtooltip
+betterf3
+cherished-worlds
+morechathistory
+better-advancements
+pets-mod
+better-mount-hud
+controlify
+dynamiccrosshair
+bettergrassify
+durability-tooltip
+client-tweaks
+ukus-armor-hud
+zfastnoise
+clientsort
+e4mc
+distanthorizons
 # Not included: Replay Mod and Sodium. Together they made the browser compiler run out of memory
 # (Replay Mod bundles a web server, Guava and image libraries; Sodium replaces the renderer with
 # desktop OpenGL code the browser doesn't have). Replay Mod's video export also needs ffmpeg.
